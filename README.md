@@ -173,5 +173,9 @@ dotnet test
 
 ### Результаты тестов
 
+<<<<<<< HEAD
 ![Результаты тестов](VetClinic/tests.png)
 >>>>>>> 844943a (Initial commit)
+=======
+![Результаты тестов](VetClinic/VetClinic.Tests/test.png)
+>>>>>>> 8061024 (Initial commit)
