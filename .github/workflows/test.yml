@@ -23,8 +23,8 @@ jobs:
       run: dotnet restore VetClinic.slnx
 
     - name: Build
-      run: dotnet build VetClinic.slnx --no-restore --configuration Release
+      run: dotnet build --no-restore --configuration Release
 
     - name: Test
       # Флаг --no-build экономит время, используя уже собранные файлы
-      run: dotnet test --solution VetClinic.slnx --no-build --configuration Release
+      run: dotnet test --no-build --configuration Release
